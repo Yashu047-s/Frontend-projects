@@ -1,0 +1,61 @@
+body{
+            background: rgb(200, 2
+20,
+ 224);  
+      }        .form
+{            max-
+width: 400px;       
+     padding: 16px;        
+    background: #fff; 
+           fo
+nt-family: s
+ans-serif;            position: abs
+olute;            left
+
+: 5
+0%;   
+         top: 50%;           
+ transform: transla
+te(-50%,-50%);      
+      text-align: center;        }
+         h1{          
+  background-co
+lor: #037737;      
+   
+   padding: 20px 0;            font-weight: 300;   
+         margin: -16px -16
+px 16px -16px; 
+           text-alig
+n: center;           
+ color: #fff;            f
+ont-size: 25px;
+        }        .f
+orm input[type="text"],.
+for
+m input[type="url"]{            box-sizing: border-box;        
+    width: 100%;            bac
+kground: #fff;            mar
+
+gin
+-bottom: 4%;        
+    border: 1px s
+oli
+d #ccc;  
+          padding: 4%;    
+        font-siz
+e: 17px;          
+  color: rgb(9,
+61,125);        
+}        .form input[t
+ype="text"]:focus,.
+form input[type="url"]:
+focus{         
+   box-shadow: 0 0 
+5px
+ #5868bf; 
+           border: 1px solid #5868bf;   
+   
+  }        #qr
+code-container{   
+         display: none;        }        button{
+            box-sizing: border-box;            width: 180px;            margin: 0 auto;            padding: 3%;            border: none;            border-radius: 3px;            font-size: 17px;            background: #0853b6;            color: #fff;            cursor: pointer;        }        .qrcode{            padding: 16px;            margin-bottom: 30px;        }        .qrcode img{            margin: 0 auto;            box-shadow: 0 0 10px rgba(67, 67, 68, 0.25);            padding: 4px;        }
